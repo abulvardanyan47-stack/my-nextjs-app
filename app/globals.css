@@ -1,0 +1,4 @@
+@source "../lib/**/*.{ts,tsx,js,jsx}";
+@source "../app/**/*.{ts,tsx,js,jsx}";
+@source "../pages/**/*.{ts,tsx,js,jsx}";
+
